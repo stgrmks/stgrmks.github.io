@@ -1,1 +1,0 @@
-# stgrmks.github.io
